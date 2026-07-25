@@ -56,3 +56,21 @@ python3 setup_top_synergies.py
 This repository is designed strictly for **workflow and algorithm demonstration**. 
 *   **No Sensitive Data:** The original synergy database containing proprietary chemical data is excluded.
 *   **Mock Database:** An example mock database (`synergy_analysis_summary.csv`) containing non-proprietary compounds is provided to show formatting requirements.
+
+
+## Data Science & Network Pharmacology Visualizations
+
+### 1. Protein-Ligand Synergy Interaction Network (Top 30)
+![Synergy Network](assets/real_network.png)
+
+### 2. High-Throughput Synergy Matrix (Proteins vs Secondary Ligands)
+![Synergy Heatmap](assets/synergy_heatmap.png)
+
+### 3. Binding Efficacy Distribution (Violin Plot)
+![Violin Plot](assets/violin_plot.png)
+
+### 4. L1 vs L2 Affinity Scatter & Top 10 Bar Chart
+<p align="center">
+  <img src="assets/real_synergy_scatter.png" width="45%" />
+  <img src="assets/real_top_bar.png" width="45%" />
+</p>
