@@ -74,3 +74,7 @@ This repository is designed strictly for **workflow and algorithm demonstration*
   <img src="assets/real_synergy_scatter.png" width="45%" />
   <img src="assets/real_top_bar.png" width="45%" />
 </p>
+
+---
+
+[inSilico Dynamics: molecular docking service](https://insilico-dynamics.com/molecular-docking/)
